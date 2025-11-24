@@ -1,0 +1,14 @@
+<form method="post">
+    {% csrf_token %}
+    name <input type="text" name="name" value="{{user.Name}}"><br>
+    email <input type="text" name="email" value="{{user.Email}}"><br>
+    mobile <input type="text" name="mobile" value="{{user.Mobile}}"><br>
+    gender <input type="text" name="gender" value="{{user.Gender}}"><br>
+    dob <input type="text" name="dob" value="{{user.DOB|date:"Y-m-d" }}"><br>
+    Role_name<input type="text" name="role" value="{{user.Role_name}}"><br>
+    address <input type="text" name="adds" value="{{user.Address}}"><br>
+    status <input type="text" name="status" value="{{user.status}}"><br>
+
+<input type="submit" value="update" name="btn">
+
+</form>

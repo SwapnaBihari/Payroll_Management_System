@@ -1,0 +1,25 @@
+<div class="container">
+    <header
+        class="d-flex flex-wrap align-items-center justify-content-center justify-content-md-between py-3 mb-4 border-bottom">
+        <div class="col-md-3 mb-2 mb-md-0"> <a href="/" class="d-inline-flex link-body-emphasis text-decoration-none">
+                <svg class="bi" width="40" height="32" role="img" aria-label="Bootstrap">
+                    <use xlink:href="#bootstrap"></use>
+                </svg> </a> </div>
+        <ul class="nav col-12 col-md-auto mb-2 justify-content-center mb-md-0">
+            {% if request.session.role == 'admin' %}
+            <li><a href="{% url 'admin_dashboard' %}" class="nav-link px-2 link-secondary">Admin dashboard</a></li>
+            {% endif %}
+
+            {% if request.session.role == 'HR' %}
+            <li><a href="{% url 'hr_dashboard' %}" class="nav-link px-2">HR_dashboard</a></li>
+            {% endif %}
+
+            <li><a href="{% url 'viewdata' %}" class="nav-link px-2">viewdata</a></li>
+            <li><a href="#" class="nav-link px-2">FAQs</a></li>
+            <li><a href="{% url 'profile' %}" class="nav-link px-2">Profile</a></li>
+            <li><a href="#" class="nav-link px-2">About</a></li>
+        </ul>
+        <a href="{% url 'logout' %}"> <button type="button" class="btn btn-outline-primary me-2">Logout</button></a>
+        
+    </header>
+</div>

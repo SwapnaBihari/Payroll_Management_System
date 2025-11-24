@@ -1,0 +1,229 @@
+{% extends "layout/base.html" %}
+
+{% block homeblock %}
+
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Learn More — Employee Management System</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- Minimal, human-made styles -->
+  <style>
+    /* ===== Design tokens ===== */
+    :root{
+      --brand: #0d6efd;
+      --ink: #23262b;
+      --muted: #5a6472;
+      --bg: #f7f8fb;
+      --card: #ffffff;
+      --line: #e6e8ee;
+      --radius: 12px;
+      --space: 16px;
+      --space-lg: 28px;
+      --shadow: 0 8px 24px rgba(0,0,0,.06);
+    }
+
+    /* ===== Base ===== */
+    html,body{height:100%}
+    body{
+      margin:0; font: 16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+      color:var(--ink); background:var(--bg);
+    }
+    img{max-width:100%; display:block}
+    a{color:var(--brand); text-decoration:none}
+    a:hover{text-decoration:underline}
+
+    /* ===== Layout ===== */
+    .wrap{max-width:1100px; margin:0 auto; padding:0 18px}
+    .hero{
+      background: linear-gradient(180deg, #eef4ff 0%, #fff 100%);
+      padding: 56px 0;
+      text-align:center;
+      border-bottom:1px solid var(--line);
+    }
+    .hero h1{margin:0 0 10px; font-size: clamp(24px, 4vw, 36px); color:var(--brand)}
+    .hero p{margin:0 auto; max-width: 820px; color:var(--muted)}
+
+    .section{padding: 32px 0}
+    .title{margin:0 0 10px; font-size: clamp(20px, 3vw, 26px); color:var(--brand)}
+    .text{color:var(--muted); margin:0 0 var(--space)}
+
+    /* ===== Cards & grids ===== */
+    .grid{
+      display:grid; gap: var(--space);
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    }
+    .card{
+      background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+      padding: var(--space); box-shadow: var(--shadow);
+    }
+    .pill{
+      display:inline-block; padding:6px 12px; border:1px solid var(--line);
+      background:#fff; border-radius:999px; margin:6px 6px 0 0; font-size:14px;
+    }
+
+    /* ===== Steps ===== */
+    .steps{display:grid; gap:var(--space); grid-template-columns: repeat(auto-fit, minmax(240px,1fr))}
+    .step{background:#fff; border:1px dashed var(--line); border-radius: var(--radius); padding: var(--space)}
+    .step strong{display:block; margin-bottom:4px}
+
+    /* ===== Thumbs (replace with screenshots later) ===== */
+    .thumb{
+      background:#e9edf3; border:1px solid var(--line); border-radius: var(--radius);
+      min-height: 140px; display:flex; align-items:center; justify-content:center; color:#6b7280; font-weight:600;
+    }
+
+    /* ===== Buttons & footer ===== */
+    .btn{
+      display:inline-block; background:var(--brand); color:#fff; border-radius:8px;
+      padding:10px 18px; border:none;
+    }
+    .btn:hover{filter:brightness(0.95); text-decoration:none}
+    footer{
+      border-top:1px solid var(--line); background:#111827; color:#c7cbd3;
+      text-align:center; padding:16px 0; margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="wrap">
+      <h1>Learn More About the Employee Management System</h1>
+      <p>
+        A web-based platform to manage employee records, attendance, leave, and payroll from a single dashboard.
+        Built to reduce manual work, improve accuracy, and bring transparency to HR operations.
+      </p>
+      <p style="margin-top:16px;">
+        <a href="index.html" class="btn">← Back to Home</a>
+      </p>
+    </div>
+  </header>
+
+  <!-- Overview -->
+  <section class="section">
+    <div class="wrap">
+      <h2 class="title">Overview</h2>
+      <p class="text">
+        The system centralizes HR workflows so organizations can onboard employees, track time and leave,
+        calculate salaries, and generate payslips—without spreadsheets or repetitive data entry.
+        Role-based access helps keep sensitive information secure.
+      </p>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section">
+    <div class="wrap">
+      <h2 class="title">Key Features</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Employee Records</h3>
+          <p class="text">Create and manage profiles with unique IDs, roles, departments, and contact details.</p>
+        </article>
+        <article class="card">
+          <h3>Attendance & Leave</h3>
+          <p class="text">Track check-ins and handle leave approvals with simple, auditable workflows.</p>
+        </article>
+        <article class="card">
+          <h3>Payroll & Payslips</h3>
+          <p class="text">Auto-calculate salaries (deductions, bonuses, taxes) and generate downloadable payslips.</p>
+        </article>
+        <article class="card">
+          <h3>Role-Based Access</h3>
+          <p class="text">Separate admin and employee views to safeguard sensitive data.</p>
+        </article>
+        <article class="card">
+          <h3>Reports</h3>
+          <p class="text">Attendance, payroll, and department summaries for quick insights and audits.</p>
+        </article>
+        <article class="card">
+          <h3>Simple UI</h3>
+          <p class="text">Clean, responsive screens optimized for desktop and mobile.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="section">
+    <div class="wrap">
+      <h2 class="title">How It Works</h2>
+      <div class="steps">
+        <div class="step">
+          <strong>1) Onboard</strong>
+          <span>Add employee details: role, department, and salary structure.</span>
+        </div>
+        <div class="step">
+          <strong>2) Track</strong>
+          <span>Record attendance and manage leave requests in one place.</span>
+        </div>
+        <div class="step">
+          <strong>3) Calculate</strong>
+          <span>Run payroll from attendance data; apply deductions, bonuses, and taxes.</span>
+        </div>
+        <div class="step">
+          <strong>4) Deliver</strong>
+          <span>Generate payslips and export reports for reviews and audits.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tech stack -->
+  <section class="section">
+    <div class="wrap">
+      <h2 class="title">Technology Stack</h2>
+      <div>
+        <span class="pill"><strong>Frontend:</strong> HTML, CSS, JavaScript</span>
+        <span class="pill"><strong>UI:</strong> Custom components (no framework required)</span>
+        <span class="pill"><strong>Backend (optional):</strong> PHP or Python</span>
+        <span class="pill"><strong>Database:</strong> MySQL / SQLite</span>
+        <span class="pill"><strong>Auth:</strong> Session or JWT</span>
+      </div>
+      <p class="text">Connect the UI to REST endpoints for CRUD operations and payroll runs as needed.</p>
+    </div>
+  </section>
+
+  <!-- Screens (replace thumbs with screenshots later) -->
+  <section class="section">
+    <div class="wrap">
+      <h2 class="title">Screens (Preview)</h2>
+      <div class="grid">
+        <div class="thumb">Login</div>
+        <div class="thumb">Dashboard</div>
+        <div class="thumb">Employees</div>
+        <div class="thumb">Attendance</div>
+        <div class="thumb">Payroll</div>
+        <div class="thumb">Reports</div>
+      </div>
+      <!-- Replace any .thumb with:
+           <img src="static/screens/your-image.png" alt="Screen name" class="card"> -->
+    </div>
+  </section>
+
+  <!-- Future work + CTA -->
+  <section class="section">
+    <div class="wrap">
+      <h2 class="title">Planned Enhancements</h2>
+      <ul class="text" style="margin-top:0">
+        <li>Biometric device integration for attendance</li>
+        <li>Email/SMS notifications for approvals and payslips</li>
+        <li>Analytics dashboard with charts</li>
+        <li>Mobile-first layout refinements</li>
+      </ul>
+
+      <p><a href="index.html" class="btn">Back to Home</a></p>
+    </div>
+  </section>
+
+</body>
+</html>
+
+
+
+{% endblock %}

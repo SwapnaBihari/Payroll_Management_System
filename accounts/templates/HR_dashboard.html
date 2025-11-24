@@ -1,0 +1,30 @@
+{% extends "alayout/base.html" %}
+{% block accountblock %}
+
+{% load static %}
+<h1>Welcome to HR Dashboard {{hrname}}</h1>
+<table border="solid">
+    <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>MObile</th>
+        <th>Gender</th>
+        <th>DOB</th>
+        <th>Role Name</th>
+        <th>Address</th>
+        <th>Status</th>
+        <th>Action</th>
+    </tr>
+    {% for user in edata %}
+    <tr>
+        <td>{{user.Name}}</td>
+        <td>{{user.Email}}</td>
+        <td>{{user.Mobile}}</td>
+        <td>{{user.Gender}}</td>
+        <td>{{user.DOB}}</td>
+        <td>{{user.Role_name}}</td>
+        <td>{{user.Address}}</td>
+    </tr>
+    {% endfor %}
+</table>
+{% endblock %}

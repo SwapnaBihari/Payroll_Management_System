@@ -1,0 +1,46 @@
+{% extends "alayout/base.html" %}
+{% block accountblock %}
+
+{% load static %}
+<h2>Welcome Admin {{adminname}}</h2>
+
+<table border="solid">
+    <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>MObile</th>
+        <th>Gender</th>
+        <th>DOB</th>
+        <th>Role Name</th>
+        <th>Address</th>
+        <th>Status</th>
+        <th>Action</th>
+    </tr>
+    {% for x in hrdata %}
+    <tr>
+        <td>{{x.Name}}</td>
+        <td>{{x.Email}}</td>
+        <td>{{x.Mobile}}</td>
+        <td>{{x.Gender}}</td>
+        <td>{{x.DOB}}</td>
+        <td>{{x.Role_name}}</td>
+        <td>{{x.Address}}</td>
+    </tr>
+    {% endfor %}
+
+    {% for user in edata %}
+    <tr>
+        <td>{{user.Name}}</td>
+        <td>{{user.Email}}</td>
+        <td>{{user.Mobile}}</td>
+        <td>{{user.Gender}}</td>
+        <td>{{user.DOB}}</td>
+        <td>{{user.Role_name}}</td>
+        <td>{{user.Address}}</td>
+    
+
+    </tr>
+    {% endfor %}
+</table>
+{% endblock %}
+    

@@ -1,0 +1,13 @@
+<form method="post">
+    {%csrf_token%}
+    First num: <input type="text" name="fno"/><br/>
+    Second num: <input type="text" name="sno"/><br/>
+    <input type="submit" name="btn" value="add">
+    <input type="submit" name="btn" value="sub">
+    <input type="submit" name="btn" value="mul">
+    <input type="submit" name="btn" value="div">
+   
+</form>
+{%if output %}
+<h2>result is : {{output}}</h2>
+{% endif %}

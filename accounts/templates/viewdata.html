@@ -1,0 +1,34 @@
+<table border="solid">
+    <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>MObile</th>
+        <th>Gender</th>
+        <th>DOB</th>
+        <th>Role Name</th>
+        <th>Address</th>
+        <th>Status</th>
+        <th>Action</th>
+    </tr>
+    {% for user in data %}
+    <tr>
+        <td>{{user.Name}}</td>
+        <td>{{user.Email}}</td>
+        <td>{{user.Mobile}}</td>
+        <td>{{user.Gender}}</td>
+        <td>{{user.DOB}}</td>
+        <td>{{user.Role_name}}</td>
+        <td>{{user.Address}}</td>
+        <td>{{user.status}}</td>
+        <form method="post">
+            {% csrf_token %}
+        <td>
+            <input type="text" name="email" value="{{user.Email}}" hidden>
+            <input type="submit" value="Edit" name="btn">
+            <input type="submit" value="Delete" name="btn">
+        </td>
+
+        </form>
+    </tr>
+    {% endfor %}
+</table>

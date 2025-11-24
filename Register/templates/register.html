@@ -1,0 +1,24 @@
+<form method="post">
+    {%csrf_token%}
+
+Name : <input type="text" name="name"><br/>
+Email : <input type="email" name="email"><br/>
+Password : <input type="password" name="pwd"><br/>
+Mobile : <input type="text" name="mobile"><br/>
+Gender : <input type="radio" value="male" name="gender">Male
+         <input type="radio" value="female" name="gender">Female<br/>
+DOB : <input type="date" name="dob"><br/>
+Address : <textarea name="adds">
+
+
+</textarea><br/>
+Role_name : <select name="role">
+    <option value="">Select your role</option>
+    <option value="admin">Admin</option>
+    <option value="hr">HR</option>
+    <option value="employee">Employee</option>
+</select>
+<br/>
+<input type="submit" value="Register" name="btn">
+</form>
+{{msg}}

@@ -1,0 +1,196 @@
+{% extends "layout/base.html" %}
+
+{% block homeblock %}
+
+{% load static %}
+
+<section class="container my-5">
+  <h2 class="text-center mb-4">Employee Management System - Frequently Asked Questions</h2>
+
+  <div class="accordion" id="faqAccordion">
+
+    <!-- FAQ 1 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="faq1">
+        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1"
+          aria-expanded="true" aria-controls="collapse1">
+          1. What is an Employee Management System?
+        </button>
+      </h2>
+      <div id="collapse1" class="accordion-collapse collapse show" aria-labelledby="faq1" data-bs-parent="#faqAccordion">
+        <div class="accordion-body">
+          An Employee Management System (EMS) is a software application designed to manage employee records, attendance, payroll, performance, and HR processes in one centralized platform.
+        </div>
+      </div>
+    </div>
+
+    <!-- FAQ 2 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="faq2">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2"
+          aria-expanded="false" aria-controls="collapse2">
+          2. What are the main features of the system?
+        </button>
+      </h2>
+      <div id="collapse2" class="accordion-collapse collapse" aria-labelledby="faq2" data-bs-parent="#faqAccordion">
+        <div class="accordion-body">
+          Key features include: employee onboarding, attendance & leave management, payroll automation, performance tracking, department-wise reporting, and secure data storage.
+        </div>
+      </div>
+    </div>
+
+    <!-- FAQ 3 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="faq3">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse3"
+          aria-expanded="false" aria-controls="collapse3">
+          3. How can employees log in to the system?
+        </button>
+      </h2>
+      <div id="collapse3" class="accordion-collapse collapse" aria-labelledby="faq3" data-bs-parent="#faqAccordion">
+        <div class="accordion-body">
+          Employees can log in using their company-provided email and password. Once logged in, they can access their attendance, payslips, and personal details.
+        </div>
+      </div>
+    </div>
+
+    <!-- FAQ 4 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="faq4">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse4"
+          aria-expanded="false" aria-controls="collapse4">
+          4. Is employee data secure in this system?
+        </button>
+      </h2>
+      <div id="collapse4" class="accordion-collapse collapse" aria-labelledby="faq4" data-bs-parent="#faqAccordion">
+        <div class="accordion-body">
+          Yes. The system uses role-based access control, data encryption, and secure authentication methods to protect employee and payroll information.
+        </div>
+      </div>
+    </div>
+
+    <!-- FAQ 5 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="faq5">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse5"
+          aria-expanded="false" aria-controls="collapse5">
+          5. Can employees apply for leave online?
+        </button>
+      </h2>
+      <div id="collapse5" class="accordion-collapse collapse" aria-labelledby="faq5" data-bs-parent="#faqAccordion">
+        <div class="accordion-body">
+          Yes. Employees can submit leave requests online. Managers are notified instantly and can approve or reject them digitally.
+        </div>
+      </div>
+    </div>
+
+    <!-- FAQ 6 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="faq6">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse6"
+          aria-expanded="false" aria-controls="collapse6">
+          6. How does payroll automation work?
+        </button>
+      </h2>
+      <div id="collapse6" class="accordion-collapse collapse" aria-labelledby="faq6" data-bs-parent="#faqAccordion">
+        <div class="accordion-body">
+          Payroll is automatically calculated based on attendance, leave records, overtime, and deductions. Payslips can be generated and downloaded directly from the portal.
+        </div>
+      </div>
+    </div>
+
+    <!-- FAQ 7 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="faq7">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse7"
+          aria-expanded="false" aria-controls="collapse7">
+          7. Can I generate reports and analytics?
+        </button>
+      </h2>
+      <div id="collapse7" class="accordion-collapse collapse" aria-labelledby="faq7" data-bs-parent="#faqAccordion">
+        <div class="accordion-body">
+          Yes. The EMS provides customizable reports for attendance, payroll, department performance, and other analytics that support decision-making.
+        </div>
+      </div>
+    </div>
+
+    <!-- FAQ 8 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="faq8">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse8"
+          aria-expanded="false" aria-controls="collapse8">
+          8. Can this system integrate with biometric or attendance devices?
+        </button>
+      </h2>
+      <div id="collapse8" class="accordion-collapse collapse" aria-labelledby="faq8" data-bs-parent="#faqAccordion">
+        <div class="accordion-body">
+          Yes. It can integrate with biometric devices to automatically capture employee check-in and check-out times.
+        </div>
+      </div>
+    </div>
+
+    <!-- FAQ 9 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="faq9">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse9"
+          aria-expanded="false" aria-controls="collapse9">
+          9. Can HR add new employees to the system easily?
+        </button>
+      </h2>
+      <div id="collapse9" class="accordion-collapse collapse" aria-labelledby="faq9" data-bs-parent="#faqAccordion">
+        <div class="accordion-body">
+          Yes. HR administrators can add new employees with basic details like name, designation, department, and salary information. The system automatically generates an Employee ID.
+        </div>
+      </div>
+    </div>
+
+    <!-- FAQ 10 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="faq10">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse10"
+          aria-expanded="false" aria-controls="collapse10">
+          10. What happens if an employee forgets their password?
+        </button>
+      </h2>
+      <div id="collapse10" class="accordion-collapse collapse" aria-labelledby="faq10" data-bs-parent="#faqAccordion">
+        <div class="accordion-body">
+          Employees can click “Forgot Password” on the login page, enter their registered email, and reset their password through a secure email link.
+        </div>
+      </div>
+    </div>
+
+    <!-- FAQ 11 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="faq11">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse11"
+          aria-expanded="false" aria-controls="collapse11">
+          11. Does it support remote or hybrid employees?
+        </button>
+      </h2>
+      <div id="collapse11" class="accordion-collapse collapse" aria-labelledby="faq11" data-bs-parent="#faqAccordion">
+        <div class="accordion-body">
+          Yes. Remote employees can log in securely from any location, mark attendance online, and access payslips and other resources without any issues.
+        </div>
+      </div>
+    </div>
+
+    <!-- FAQ 12 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="faq12">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse12"
+          aria-expanded="false" aria-controls="collapse12">
+          12. Is there technical support available for users?
+        </button>
+      </h2>
+      <div id="collapse12" class="accordion-collapse collapse" aria-labelledby="faq12" data-bs-parent="#faqAccordion">
+        <div class="accordion-body">
+          Yes. Our support team is available 24/7 via email and chat to help resolve any technical or user-related issues with the Employee Management System.
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+{% endblock %}
+
+

@@ -1,0 +1,8 @@
+<form method="post">
+    {%csrf_token%}
+    Email <input type="email" name="email"><br>
+    password <input type="text" name="pwd"><br>
+
+    <input type="submit" value="LOGIN" name="btn">
+</form>
+{{errormsg}}
